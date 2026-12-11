@@ -1,0 +1,12 @@
+# Core dependencies 
+azure-ai-projects==2.11.0
+azure-identity==1.27.1
+openai==3.66.0
+python-dotenv==1.2.4
+
+# Evaluation, tracing and tests
+azure-ai-evaluation
+azure-monitor-opentelemetry
+opentelemetry-sdk
+azure-core-tracing-opentelemetry
+pytest

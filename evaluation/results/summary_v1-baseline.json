@@ -1,0 +1,20 @@
+{
+  "tag": "v1-baseline",
+  "agent_version": "Internal-HR-Navigator-SDK:12",
+  "instructions": "v1",
+  "rows": 11,
+  "groundedness_avg": 5.0,
+  "relevance_avg": 4.18,
+  "similarity_avg": 4.73,
+  "tool_selection_accuracy_pct": 100.0,
+  "function_tool_accuracy_pct": 100.0,
+  "builtin_tool_accuracy_pct": 100.0,
+  "latency_ms_avg": 4507.9,
+  "latency_ms_p50": 4294.8,
+  "latency_ms_p95": 6656.8,
+  "model_ms_avg": 4507.4,
+  "tool_ms_avg": 0.06,
+  "tokens_total": 67645,
+  "tokens_avg": 6149.5,
+  "errors": 0
+}
